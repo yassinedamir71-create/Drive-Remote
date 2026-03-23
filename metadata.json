@@ -1,0 +1,5 @@
+{
+  "name": "Scribd to Drive Porter",
+  "description": "A powerful Remote Upload tool to fetch documents from Scribd (or any URL) and save them directly to your Google Drive.",
+  "requestFramePermissions": []
+}
